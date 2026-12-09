@@ -8,11 +8,11 @@
 <title>Ibrahima & Djenabou — Notre mariage</title>
 <link rel="preconnect" href="https://images.unsplash.com">
 <style>
-:root{--wine:#401b2b;--wine2:#6a3047;--gold:#d9b879;--cream:#fbf7f0;--ink:#30242a}
+:root{--wine:#401b2b;--gold:#d9b879;--cream:#fbf7f0;--ink:#30242a}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
 nav{position:absolute;z-index:2;top:0;left:0;width:100%;display:flex;justify-content:center;gap:30px;padding:25px 15px;font:11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}nav a{color:#fff;text-decoration:none}
 .hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:100px 22px 65px;color:#fff;background:linear-gradient(180deg,rgba(28,13,21,.38),rgba(39,15,27,.86)),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85') center/cover}
-.hero-inner{max-width:780px}.eyebrow,.kicker{letter-spacing:.24em;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--gold)}.hero h1{font-size:clamp(3.5rem,11vw,7rem);font-weight:400;line-height:.98;margin:28px 0 18px}.amp{color:var(--gold);font-style:italic}.date{font-size:clamp(1rem,3vw,1.35rem);letter-spacing:.16em}.intro{font-size:1.12rem;line-height:1.8;color:#f2e8e3;max-width:540px;margin:27px auto 32px}.btn{display:inline-block;padding:14px 25px;border:1px solid var(--gold);color:#fff;text-decoration:none;letter-spacing:.08em;text-transform:uppercase;font:11px Arial,sans-serif;transition:.2s}.btn:hover{background:var(--gold);color:var(--wine)}
+.hero-inner{max-width:780px}.eyebrow{letter-spacing:.24em;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--gold)}.hero h1{font-size:clamp(3.5rem,11vw,7rem);font-weight:400;line-height:.98;margin:28px 0 18px}.amp{color:var(--gold);font-style:italic}.date{font-size:clamp(1rem,3vw,1.35rem);letter-spacing:.16em}.intro{font-size:1.12rem;line-height:1.8;color:#f2e8e3;max-width:540px;margin:27px auto 32px}.btn{display:inline-block;padding:14px 25px;border:1px solid var(--gold);color:#fff;text-decoration:none;letter-spacing:.08em;text-transform:uppercase;font:11px Arial,sans-serif;transition:.2s}.btn:hover{background:var(--gold);color:var(--wine)}
 section{padding:82px 20px}.wrap{max-width:1050px;margin:auto}.section-kicker{text-align:center;color:#a17a3f;text-transform:uppercase;letter-spacing:.22em;font:11px Arial,sans-serif}.section-title{text-align:center;color:var(--wine);font-size:clamp(2.2rem,6vw,3.4rem);font-weight:400;margin:12px 0 18px}.lead{text-align:center;max-width:650px;margin:0 auto 42px;line-height:1.8;color:#6b5b5c}
 .countdown{display:flex;justify-content:center;gap:14px;margin:0 auto 44px}.timebox{min-width:78px;padding:14px 10px;background:#fff;border:1px solid #eadfce;text-align:center}.timebox strong{display:block;font-size:1.8rem;font-weight:400;color:var(--wine)}.timebox span{font:10px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#8a7779}
 .events{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.event{background:#fff;border:1px solid #eadfce;padding:29px 24px;min-height:250px;box-shadow:0 12px 35px #4b26300b}.event .day{font:10px Arial,sans-serif;letter-spacing:.15em;color:#9a7844;text-transform:uppercase}.event h3{font-size:1.65rem;font-weight:400;color:var(--wine);margin:15px 0}.event p{line-height:1.7;color:#66595a;margin:8px 0}.event strong{color:var(--wine)}
@@ -25,41 +25,15 @@ footer{text-align:center;background:#351b27;color:#eadfcf;padding:42px 20px}foot
 </head>
 <body>
 <nav><a href="#programme">Programme</a><a href="#invitation">Invitation</a><a href="#galerie">Galerie</a><a href="#infos">Informations</a></nav>
-<header class="hero"><div class="hero-inner">
-<div class="eyebrow">Par la grâce d’Allah, nous nous unissons</div>
-<h1>Ibrahima <span class="amp">&</span><br>Djenabou</h1>
-<div class="date">29 & 30 DÉCEMBRE 2026</div>
-<p class="intro">Deux cœurs, un même chemin, pour une vie pleine d’amour et de bonheur.</p>
-<a class="btn" href="#programme">Découvrir le programme</a>
-</div></header>
+<header class="hero"><div class="hero-inner"><div class="eyebrow">Par la grâce d’Allah, nous nous unissons</div><h1>Ibrahima <span class="amp">&</span><br>Djenabou</h1><div class="date">29 & 30 DÉCEMBRE 2026</div><p class="intro">Deux cœurs, un même chemin, pour une vie pleine d’amour et de bonheur.</p><a class="btn" href="#programme">Découvrir le programme</a></div></header>
 <main>
-<section id="programme"><div class="wrap">
-<div class="section-kicker">Le grand jour approche</div><h2 class="section-title">Le programme</h2>
-<p class="lead">Nous serons heureux de partager ces moments précieux avec vous.</p>
+<section id="programme"><div class="wrap"><div class="section-kicker">Le grand jour approche</div><h2 class="section-title">Le programme</h2><p class="lead">Nous serons heureux de partager ces moments précieux avec vous.</p>
 <div class="countdown" aria-label="Compte à rebours"><div class="timebox"><strong id="days">--</strong><span>Jours</span></div><div class="timebox"><strong id="hours">--</strong><span>Heures</span></div><div class="timebox"><strong id="minutes">--</strong><span>Minutes</span></div><div class="timebox"><strong id="seconds">--</strong><span>Secondes</span></div></div>
-<div class="events">
-<article class="event"><div class="day">Mardi · 29 décembre</div><h3>Dembadon</h3><p><strong>16 h · Kankankoura</strong></p><p>Une soirée pour lancer les festivités en famille et entre proches.</p></article>
-<article class="event"><div class="day">Mercredi · 30 décembre</div><h3>Mariage religieux</h3><p><strong>8 h · Kankankoura</strong></p><p>Notre union célébrée selon la tradition musulmane, en présence de nos familles.</p></article>
-<article class="event"><div class="day">Mercredi · 30 décembre</div><h3>Réception</h3><p><strong>15 h · Bateau-Bâ</strong></p><p>Centre culturel. Un moment de joie, de partage et de célébration.</p></article>
-</div></div></section>
-<section class="invitation" id="invitation"><div class="wrap"><div class="invitation-card">
-<div class="monogram">I & D</div><h2 class="section-title">Notre faire-part</h2>
-<p>Ibrahima et Djenabou ont le plaisir de vous convier à leur union sacrée. Votre présence sera pour nous une grande joie.</p>
-<p>Avec toute notre affection,<br><strong>Les familles Thiam</strong></p>
-</div></div></section>
-<section id="galerie"><div class="wrap"><div class="section-kicker">Un jour inoubliable</div><h2 class="section-title">L’amour en images</h2><p class="lead">Quelques ambiances pour célébrer la beauté de cette journée.</p>
-<div class="gallery">
-<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80" alt="Décoration élégante de mariage">
-<img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Célébration de mariage">
-<img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80" alt="Table de réception">
-<img src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?auto=format&fit=crop&w=800&q=80" alt="Fleurs de mariage">
-<img src="https://images.unsplash.com/photo-1507504031003-b417219a0ecido?auto=format&fit=crop&w=800&q=80" alt="Ambiance festive">
-</div></div></section>
-<section id="infos"><div class="wrap"><div class="section-kicker">Quelques informations</div><h2 class="section-title">Préparons ces instants</h2>
-<div class="details"><div class="detail"><h3>Tenue conseillée</h3><p>Pour le mariage religieux, une tenue sobre et pudique est recommandée. Pour la réception, boubou, bazin, wax et tenues traditionnelles sont les bienvenus.</p></div><div class="detail"><h3>Horaires</h3><p>Les heures indiquées correspondent au début de chaque événement. Nous avons hâte de vous retrouver.</p></div></div>
-</div></section></main>
+<div class="events"><article class="event"><div class="day">Mardi · 29 décembre</div><h3>Dembadon</h3><p><strong>16 h · Kankankoura</strong></p><p>Une soirée pour lancer les festivités en famille et entre proches.</p></article><article class="event"><div class="day">Mercredi · 30 décembre</div><h3>Mariage religieux</h3><p><strong>8 h · Kankankoura</strong></p><p>Notre union célébrée selon la tradition musulmane, en présence de nos familles.</p></article><article class="event"><div class="day">Mercredi · 30 décembre</div><h3>Réception</h3><p><strong>15 h · Bateau-Bâ</strong></p><p>Centre culturel. Un moment de joie, de partage et de célébration.</p></article></div></div></section>
+<section class="invitation" id="invitation"><div class="wrap"><div class="invitation-card"><div class="monogram">I & D</div><h2 class="section-title">Notre faire-part</h2><p>Ibrahima et Djenabou ont le plaisir de vous convier à leur union sacrée. Votre présence sera pour nous une grande joie.</p><p>Avec toute notre affection,<br><strong>Les familles Thiam</strong></p></div></div></section>
+<section id="galerie"><div class="wrap"><div class="section-kicker">Un jour inoubliable</div><h2 class="section-title">L’amour en images</h2><p class="lead">Quelques ambiances pour célébrer la beauté de cette journée.</p><div class="gallery"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80" alt="Décoration élégante de mariage"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Célébration de mariage"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80" alt="Table de réception"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?auto=format&fit=crop&w=800&q=80" alt="Fleurs de mariage"><img src="https://images.unsplash.com/photo-1507504031003-b417219a0ecido?auto=format&fit=crop&w=800&q=80" alt="Ambiance festive"></div></div></section>
+<section id="infos"><div class="wrap"><div class="section-kicker">Quelques informations</div><h2 class="section-title">Préparons ces instants</h2><div class="details"><div class="detail"><h3>Tenue libre</h3><p>Aucune règle vestimentaire n’est imposée. Chacun est libre de venir dans la tenue de son choix.</p></div><div class="detail"><h3>Horaires</h3><p>Les heures indiquées correspondent au début de chaque événement. Nous avons hâte de vous retrouver.</p></div></div></div></section>
+</main>
 <footer><div class="monogram">I & D</div><p>29 & 30 DÉCEMBRE 2026 · FAMILLES THIAM</p><p>Deux cœurs, un même chemin.</p></footer>
-<script>
-(function(){const target=new Date('2026-12-29T16:00:00Z').getTime();function tick(){let diff=Math.max(0,target-Date.now());const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};Object.keys(vals).forEach(k=>{const el=document.getElementById(k);if(el)el.textContent=String(vals[k]).padStart(2,'0')})}tick();setInterval(tick,1000)})();
-</script>
+<script>(function(){const target=new Date('2026-12-29T16:00:00Z').getTime();function tick(){let diff=Math.max(0,target-Date.now());const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};Object.keys(vals).forEach(k=>{const el=document.getElementById(k);if(el)el.textContent=String(vals[k]).padStart(2,'0')})}tick();setInterval(tick,1000)})();</script>
 </body></html>
